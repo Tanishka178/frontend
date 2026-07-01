@@ -9,7 +9,7 @@ function App() {
     salary: "",
   });
 
-  const API_URL = "http://localhost:5100/employees";
+  const API_URL = "https://backend-bwsy.onrender.com/employees";
 
   // FETCH EMPLOYEES
 
